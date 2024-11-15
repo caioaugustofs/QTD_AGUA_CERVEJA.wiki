@@ -25,3 +25,11 @@ source venv/bin/activate  # No Windows, use venv\Scripts\activate
 pip install -r requirements.txt
 
 ```
+
+3. Rodar o programa: Para rodar o programa, basta executar o arquivo main.py:
+```sn
+python main.py
+```
+
+4. Exemplo de Execução: O programa solicitará informações sobre a produção de cerveja (como quantidade de cerveja final, razão água/malte, etc.), e então exibirá os cálculos realizados.
+
